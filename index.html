@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>gds.clothes</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: Helvetica, Arial, sans-serif;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  background:#f3f3f3;
+  color:#000;
+  animation:fade 0.8s ease;
+}
+
+@keyframes fade{
+  from{opacity:0}
+  to{opacity:1}
+}
+
+/* HEADER */
+header{
+  background:#000;
+  color:#fff;
+  padding:15px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  position:sticky;
+  top:0;
+  z-index:999;
+}
+
+.menu{font-size:22px}
+.logo{
+  font-weight:700;
+  letter-spacing:3px;
+}
+.icons{font-size:18px}
+
+/* HERO */
+.hero{
+  background:#000;
+  color:#fff;
+  text-align:center;
+  padding:60px 20px;
+}
+
+.hero h1{
+  font-size:28px;
+  letter-spacing:5px;
+}
+
+.hero p{
+  margin-top:10px;
+  color:#aaa;
+}
+
+/* CATALOGO */
+.catalogo{
+  padding:15px;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:15px;
+}
+
+.card{
+  background:#fff;
+  border-radius:12px;
+  padding:10px;
+  text-align:center;
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-5px);
+  box-shadow:0 10px 25px rgba(0,0,0,0.15);
+}
+
+.card img{
+  width:100%;
+  border-radius:10px;
+}
+
+.marca{
+  font-size:11px;
+  color:#999;
+  margin-top:8px;
+}
+
+.nombre{
+  font-size:13px;
+  font-weight:600;
+  margin:5px 0;
+}
+
+.precio{
+  font-size:14px;
+  font-weight:700;
+}
+
+.btn{
+  display:block;
+  margin-top:8px;
+  padding:8px;
+  background:#000;
+  color:#fff;
+  text-decoration:none;
+  font-size:12px;
+  border-radius:6px;
+  transition:0.3s;
+}
+
+.btn:hover{
+  background:#222;
+}
+
+/* ABOUT */
+.about{
+  background:#fff;
+  margin:15px;
+  padding:25px;
+  border-radius:12px;
+  text-align:center;
+}
+
+.about h2{
+  margin-bottom:10px;
+}
+
+/* CONTACTO */
+.contacto{
+  background:#000;
+  color:#fff;
+  text-align:center;
+  padding:35px 20px;
+}
+
+.contacto a{
+  color:#fff;
+  text-decoration:none;
+  font-weight:700;
+}
+
+/* FOOTER */
+footer{
+  text-align:center;
+  padding:15px;
+  font-size:12px;
+  color:#777;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="menu">☰</div>
+  <div class="logo">GDS</div>
+  <div class="icons">🔍 🛒</div>
+</header>
+
+<section class="hero">
+  <h1>GDS.CLOTHES</h1>
+  <p>Streetwear auténtico</p>
+</section>
+
+<section class="catalogo">
+  <div class="grid">
+
+    <!-- PRODUCTO -->
+    <div class="card">
+      <img src="https://via.placeholder.com/400" alt="">
+      <div class="marca">AMI PARIS</div>
+      <div class="nombre">AMI PARIS TRACKSUIT</div>
+      <div class="precio">75,00€</div>
+      <a class="btn" href="https://instagram.com/gds.clothes">Comprar</a>
+    </div>
+
+    <!-- DUPLICA ESTE BLOQUE PARA CADA PRODUCTO -->
+    <div class="card">
+      <img src="https://via.placeholder.com/400" alt="">
+      <div class="marca">NIKE</div>
+      <div class="nombre">AIR FORCE 1 LOW</div>
+      <div class="precio">65,00€</div>
+      <a class="btn" href="https://instagram.com/gds.clothes">Comprar</a>
+    </div>
+
+  </div>
+</section>
+
+<section class="about">
+  <h2>Sobre gds.clothes</h2>
+  <p>
+    Fundada el <strong>22 de diciembre de 2025</strong>, gds.clothes nace
+    para representar el streetwear real. No seguimos tendencias,
+    las vestimos.
+  </p>
+</section>
+
+<section class="contacto">
+  <p>Pedidos solo por Instagram</p>
+  <a href="https://instagram.com/gds.clothes">@gds.clothes</a>
+</section>
+
+<footer>
+  © 2026 gds.clothes
+</footer>
+
+</body>
+</html>
